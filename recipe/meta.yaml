@@ -23,6 +23,8 @@ requirements:
     - setuptools-scm >=8
   run:
     - array-api-compat
+    - click
+    - numpy
     - pint
     - python >={{ python_min }}
 
